@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Qo'qon — Farg'ona vodiysi marvaridi</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+      color: #1f2933;
+      background: #faf7f2;
+      line-height: 1.6;
+    }
+    .hero {
+      min-height: 70vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 2rem 1.5rem;
+      background: linear-gradient(135deg, #0f4c5c 0%, #1b7a6e 60%, #c9a227 100%);
+      color: #fff;
+    }
+    .hero h1 {
+      font-size: clamp(2.8rem, 8vw, 5rem);
+      letter-spacing: 0.06em;
+      margin-bottom: 0.5rem;
+    }
+    .hero p {
+      font-size: clamp(1rem, 2.5vw, 1.35rem);
+      opacity: 0.92;
+      max-width: 34rem;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: 3rem 1.5rem; }
+    section { margin-bottom: 3.5rem; }
+    h2 {
+      font-size: 1.75rem;
+      color: #0f4c5c;
+      margin-bottom: 1rem;
+      border-left: 5px solid #c9a227;
+      padding-left: 0.75rem;
+    }
+    p { margin-bottom: 1rem; }
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 1.4rem;
+      box-shadow: 0 4px 18px rgba(15, 76, 92, 0.09);
+      border-top: 4px solid #c9a227;
+    }
+    .card h3 { color: #0f4c5c; margin-bottom: 0.5rem; font-size: 1.15rem; }
+    .card p { margin: 0; font-size: 0.95rem; color: #52606d; }
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      font-size: 0.9rem;
+      color: #7b8794;
+      border-top: 1px solid #e4e0d8;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <h1>Qo'qon</h1>
+    <p>Farg'ona vodiysining qadimiy shahri va Qo'qon xonligining markazi</p>
+  </header>
+
+  <main>
+    <section>
+      <h2>Shahar haqida</h2>
+      <p>Qo'qon — Farg'ona vodiysidagi eng qadimiy shaharlardan biri. XVIII asrda Qo'qon xonligining poytaxti bo'lgan va savdo, hunarmandchilik hamda madaniyat markazi sifatida tanilgan.</p>
+      <p>Bugun shahar o'zining me'moriy yodgorliklari, kulolchilik an'analari va mehmondo'stligi bilan mashhur.</p>
+    </section>
+
+    <section>
+      <h2>Diqqatga sazovor joylar</h2>
+      <div class="cards">
+        <article class="card">
+          <h3>Xudoyorxon o'rdasi</h3>
+          <p>XIX asrda qurilgan saroy majmuasi. 7 ta hovli va 100 dan ortiq xonalari bor.</p>
+        </article>
+        <article class="card">
+          <h3>Juma masjidi</h3>
+          <p>Katta ustunlar bilan mashhur qadimiy masjid. Markaziy namozgohi 98 ta ustunga tayangan.</p>
+        </article>
+        <article class="card">
+          <h3>Norbo'tabiy madrasasi</h3>
+          <p>XVIII asrga oid madrasa. Hozirda hududda hunarmandlar va kulollar faoliyat yuritadi.</p>
+        </article>
+        <article class="card">
+          <h3>Rishton kulolchiligi</h3>
+          <p>Qo'qon yaqinidagi Rishton o'zining ko'k va feruza naqshli sopol buyumlari bilan nom chiqargan.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Qo'qon shahri haqida sahifa
+  </footer>
+</body>
+</html>
